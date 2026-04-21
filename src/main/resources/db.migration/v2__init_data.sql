@@ -1,4 +1,5 @@
-INSERT INTO order1 (customer_name, phone_number, total_price, status)
+
+INSERT INTO order_entity (customer_name, phone_number, total_price, status)
 VALUES ('Nguyen Van A', '0901000001', 150000, 'Completed'),
        ('Tran Thi B', '0901000002', 250000, 'Pending'),
        ('Le Van C', '0901000003', 300000, 'Processing'),
@@ -48,4 +49,4 @@ VALUES ('Nguyen Van A', '0901000001', 150000, 'Completed'),
        ('Bui Ngoc U2', '0901000047', 288000, 'Processing'),
        ('Vu Hoang V2', '0901000048', 398000, 'Completed'),
        ('Dang Thi W2', '0901000049', 448000, 'Pending'),
-       ('Truong Van X2', '0901000050', 598000, 'Completed');
+       ('Truong Van X2', '0901000050', 598000, 'Completed')

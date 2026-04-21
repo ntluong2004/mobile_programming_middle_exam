@@ -1,7 +1,4 @@
-create database OrderDB;
-
-use orderdb;
-create table order1
+create table order_entity
 (
     id int auto_increment primary key,
     customer_name varchar(50) not null,
